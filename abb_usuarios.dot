@@ -1,0 +1,16 @@
+digraph ABB_Usuarios {
+  node [shape=record, color=blue, fontcolor=black];
+  usr_UserA [label="<f0> |<f1> UserA| <f2> "];
+  usr_UserB [label="<f0> |<f1> UserB| <f2> "];
+  usr_UserC [label="<f0> |<f1> UserC| <f2> "];
+  img_UserC_2 [label="img2", shape=box, color=red];
+  usr_UserC:f1 -> img_UserC_2;
+  usr_UserB:f2 -> usr_UserC:f1;
+  img_UserB_1 [label="img1", shape=box, color=red];
+  usr_UserB:f1 -> img_UserB_1;
+  usr_UserA:f2 -> usr_UserB:f1;
+  img_UserA_4 [label="img4", shape=box, color=red];
+  usr_UserA:f1 -> img_UserA_4;
+  img_UserA_3 [label="img3", shape=box, color=red];
+  img_UserA_4 -> img_UserA_3;
+}

@@ -1,0 +1,30 @@
+digraph ListaImagenes {
+  rankdir=LR;
+  node [shape=box];
+  { rank=same; 
+    img_4 [label="imagen4"];
+    img_1 [label="imagen1"];
+    img_2 [label="imagen2"];
+    img_30 [label="imagen30"];
+  }
+  img_4 -> img_1;
+  img_1 -> img_4;
+  img_1 -> img_2;
+  img_2 -> img_1;
+  img_2 -> img_30;
+  img_30 -> img_2;
+  img_30 -> img_4;
+  img_4 -> img_30;
+  ref_4_4 [label="capa_4", style=rounded];
+  img_4 -> ref_4_4;
+  ref_4_5 [label="capa_5", style=rounded];
+  ref_4_4 -> ref_4_5;
+  ref_1_6 [label="capa_6", style=rounded];
+  img_1 -> ref_1_6;
+  ref_2_7 [label="capa_7", style=rounded];
+  img_2 -> ref_2_7;
+  ref_2_8 [label="capa_8", style=rounded];
+  ref_2_7 -> ref_2_8;
+  ref_30_9 [label="capa_9", style=rounded];
+  img_30 -> ref_30_9;
+}

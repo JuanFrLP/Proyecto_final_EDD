@@ -1,0 +1,20 @@
+digraph ABB_Capas {
+  node [shape=record, height=0.5];
+  nodo_4 [label="<f0> |<f1> capa_4| <f2> "];
+  nodo_2 [label="<f0> |<f1> capa_2| <f2> "];
+  nodo_1 [label="<f0> |<f1> capa_1| <f2> "];
+  nodo_2:f0 -> nodo_1:f1;
+  nodo_3 [label="<f0> |<f1> capa_3| <f2> "];
+  nodo_2:f2 -> nodo_3:f1;
+  nodo_4:f0 -> nodo_2:f1;
+  nodo_6 [label="<f0> |<f1> capa_6| <f2> "];
+  nodo_5 [label="<f0> |<f1> capa_5| <f2> "];
+  nodo_6:f0 -> nodo_5:f1;
+  nodo_8 [label="<f0> |<f1> capa_8| <f2> "];
+  nodo_7 [label="<f0> |<f1> capa_7| <f2> "];
+  nodo_8:f0 -> nodo_7:f1;
+  nodo_9 [label="<f0> |<f1> capa_9| <f2> "];
+  nodo_8:f2 -> nodo_9:f1;
+  nodo_6:f2 -> nodo_8:f1;
+  nodo_4:f2 -> nodo_6:f1;
+}
